@@ -175,6 +175,22 @@ Output:
 
 You can see more examples in the [examples](examples) directory.
 
+### Prompt optimisation
+
+Curator now ships with built-in [GEPA](https://github.com/gepa-ai/gepa) support:
+
+```python
+from bespokelabs.curator.gepa_integration import run_gepa_optimization
+from gepa.adapters.default_adapter.default_adapter import DefaultAdapter
+
+dataset = run_gepa_optimization(
+    "Write a haiku about {topic}",
+    initial_dataset_size=100,
+    full_dataset_size=1000,
+    adapter=DefaultAdapter(model="gpt-4o-mini")
+)
+```
+
 See the [docs](https://docs.bespokelabs.ai/) for more details as well as
 for troubleshooting information.
 

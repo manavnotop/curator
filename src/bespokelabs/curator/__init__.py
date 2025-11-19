@@ -8,10 +8,11 @@ except importlib.metadata.PackageNotFoundError:
     __version__ = "unknown"
 
 from .code_executor.code_executor import CodeExecutor
+from .gepa_integration import GEPAIntegration, run_gepa_optimization
 from .llm.llm import LLM
 from .types import prompt as types
 from .utils import load_dataset, push_to_viewer
 
-__all__ = ["LLM", "CodeExecutor", "types", "push_to_viewer", "load_dataset", "__version__"]
+__all__ = ["LLM", "CodeExecutor", "types", "push_to_viewer", "load_dataset", "GEPAIntegration", "run_gepa_optimization", "__version__"]
 
 from .log import _CONSOLE  # noqa: F401
